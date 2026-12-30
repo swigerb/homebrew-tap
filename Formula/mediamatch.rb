@@ -3,11 +3,11 @@ class Mediamatch < Formula
   homepage "https://github.com/swigerb/MediaMatch"
 
   if OS.mac?
-    url "https://github.com/swigerb/MediaMatch/releases/download/v1.2.0/MediaMatch-CLI-1.2.0-osx-arm64.tar.gz"
-    sha256 "f7c3ee40cf588a81c8a761e2621637f27d33153070bbf5f0e58607c4210c6c68"
+    url "https://github.com/swigerb/MediaMatch/releases/download/v1.3.0/MediaMatch-CLI-1.3.0-osx-arm64.tar.gz"
+    sha256 "f2e34f8cb4fa467768bedda5e388cb26fa2e82617e60196de0b3d0aa0975c2a5"
   elsif OS.linux?
-    url "https://github.com/swigerb/MediaMatch/releases/download/v1.2.0/MediaMatch-CLI-1.2.0-linux-x64.tar.gz"
-    sha256 "2a89354708b86b86c67c77b4550cea24e8b6d626179c75e5493aff40a4e79678"
+    url "https://github.com/swigerb/MediaMatch/releases/download/v1.3.0/MediaMatch-CLI-1.3.0-linux-x64.tar.gz"
+    sha256 "354d05f5190e7096f4e609c87dc2c9a3cb962751f4d7d73c0a2b63ef2acace69"
   end
 
   license "MIT"
